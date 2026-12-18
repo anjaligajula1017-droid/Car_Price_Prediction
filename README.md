@@ -74,4 +74,4 @@ An Aspiring Machine Learning Developer
 
 Try the Car Price Prediction application:
 
- https://8adf8ddefc8ab8ccff.gradio.live
+https://carpriceprediction-jyjqpb29lyptmdqvqcmyqc.streamlit.app/
